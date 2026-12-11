@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "source": "City of Delta Development Staff Reports",
+    "extraction_engine": "Ollama local pipeline (qwen2.5vl:7b + qwen2.5:7b-instruct)",
+    "hardware": "Ocean Falls MicroNode (RTX 5080, 100% local, zero cloud egress)",
+    "updated_at": "2026-12-11"
+  },
+  "projects": [
+    {
+      "plain_english_summary": "The City of Delta is considering a rezoning application for 1505 56 Street in Tsawwassen to allow a six-storey mixed-use rental apartment building with 45 rental units and four commercial units. The application includes a development variance permit and development permit to address various zoning requirements.",
+      "extraction_audit": {
+        "verbatim_quotes": [
+          {
+            "field": "file_number",
+            "page": 1,
+            "quote": "File No.: LU009955"
+          },
+          {
+            "field": "project_title",
+            "page": 1,
+            "quote": "Rezoning, Development Variance Permit and Development Permit for a Mixed-Use Rental Apartment Building at 1505 56 Street"
+          },
+          {
+            "field": "addresses",
+            "page": 1,
+            "quote": "1505 56 Street"
+          },
+          {
+            "field": "neighbourhood",
+            "page": 1,
+            "quote": "Tsawwassen"
+          },
+          {
+            "field": "specs.total_units",
+            "page": 2,
+            "quote": "45 rental apartment units (25 one-bedroom and 20 two-bedroom units)"
+          },
+          {
+            "field": "specs.storeys",
+            "page": 2,
+            "quote": "six-storey building"
+          },
+          {
+            "field": "specs.commercial_units",
+            "page": 2,
+            "quote": "four commercial retail units on the ground floor"
+          },
+          {
+            "field": "specs.amenity_space",
+            "page": 2,
+            "quote": "198 m² (2,131 ft²) of common outdoor amenity space and 75 m² (807 ft²) of common indoor amenity area"
+          },
+          {
+            "field": "specs.parking_spaces",
+            "page": 2,
+            "quote": "35 residential parking spaces, 14 commercial spaces, and one loading space"
+          }
+        ],
+        "missing_or_uncertain_fields": []
+      },
+      "file_number": "LU009955",
+      "project_title": "Rezoning, Development Variance Permit and Development Permit for a Mixed-Use Rental Apartment Building at 1505 56 Street",
+      "neighbourhood": "Tsawwassen",
+      "addresses": [
+        "1505 56 Street"
+      ],
+      "applicant": null,
+      "application_types": [
+        "Rezoning",
+        "Development Variance Permit",
+        "Development Permit"
+      ],
+      "bylaw_numbers": [
+        "Bylaw No. 8574"
+      ],
+      "current_status": "Under consideration",
+      "report_date": "June 15, 2026",
+      "source_pdf_url": "samples/Permit.pdf",
+      "specs": {
+        "zoning": {
+          "existing_zoning": "Core Commercial (C1)",
+          "proposed_zoning": "Mixed Use Apartment 6 Rental (MU6R)",
+          "ocp_designation": null
+        },
+        "storeys": "6 storeys",
+        "height": null,
+        "total_units": 45,
+        "unit_mix": [
+          {
+            "unit_type": "1-Bedroom",
+            "count": 25,
+            "notes": null
+          },
+          {
+            "unit_type": "2-Bedroom",
+            "count": 20,
+            "notes": null
+          },
+          {
+            "unit_type": "Commercial",
+            "count": 4,
+            "notes": "Ground floor retail"
+          }
+        ],
+        "parking": {
+          "provided_spaces": 49,
+          "required_spaces": null,
+          "visitor_spaces": null,
+          "bicycle_spaces": null,
+          "notes": "35 residential, 14 commercial, 1 loading"
+        },
+        "fsr": "2.5",
+        "cac": null
+      },
+      "timeline": [],
+      "staff_contact": {
+        "name": "Janet Zazubek",
+        "title": "Planner",
+        "department": "Development Department",
+        "phone": null,
+        "email": null
+      }
+    }
+  ]
+}
