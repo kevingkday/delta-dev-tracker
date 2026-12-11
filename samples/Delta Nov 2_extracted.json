@@ -1,0 +1,73 @@
+{
+  "file_number": null,
+  "project_title": null,
+  "neighbourhood": null,
+  "addresses": [],
+  "applicant": null,
+  "application_types": [],
+  "bylaw_numbers": [],
+  "current_status": null,
+  "plain_english_summary": "The inaugural meeting of the new Delta City Council was held on November 2, 2026, with various appointments and acknowledgments made, including the appointment of Mayor Melissa Granum and Councillors to various boards and organizations.",
+  "specs": {
+    "zoning": null,
+    "storeys": null,
+    "height": null,
+    "total_units": null,
+    "unit_mix": [],
+    "parking": null,
+    "fsr": null,
+    "cac": null
+  },
+  "timeline": [],
+  "staff_contact": null,
+  "extraction_audit": {
+    "verbatim_quotes": [
+      {
+        "field": "file_number",
+        "page": 1,
+        "quote": "186"
+      },
+      {
+        "field": "meeting_date",
+        "page": 1,
+        "quote": "November 2, 2026, 7:00 p.m."
+      },
+      {
+        "field": "meeting_location",
+        "page": 1,
+        "quote": "Council Chamber, Delta City Hall, 4500 Clarence Taylor Crescent, Delta, BC"
+      },
+      {
+        "field": "members_present",
+        "page": 1,
+        "quote": "Members Present: Mayor Melissa Granum, Councillor Sylvia Bishop, Councillor Daniel Boisvert, Councillor Alexander Fischer, Councillor Alicia Guichon, Councillor Tammy Hansen, Councillor Jat Puri"
+      },
+      {
+        "field": "staff_present",
+        "page": 1,
+        "quote": "Staff Present: Peter Weeber, City Manager, Marcy Sangret, Deputy City Manager, Hanieh Berg, Corporate Officer, Anne Berry, General Manager, Development, Navin Chand, General Manager, Finance, Steven Lan, General Manager, Engineering, Doreann Mayhew, General Manager, Facilities & Major Projects, Larry Rourke, General Manager, Human Resources, Josh Turner, General Manager, Parks, Recreation & Culture, Mike Brotherston, Director, Corporate Services, Laurie Darcus, Director, Legislative Services, Recorder: Jessica Gruchey, Legislative Services"
+      },
+      {
+        "field": "agenda_items",
+        "page": 2,
+        "quote": "1. CALL TO ORDER\n2. TSAWWASSEN FIRST NATION WELCOME\n3. MUSQUEAM INDIAN BAND WELCOME\n4. INTRODUCTION OF THE HONOURABLE JUSTICE DION\n5. ADMINISTRATION OF OATH OF OFFICE & OATH OF ALLEGIANCE ON MAYOR-ELECT\n6. ADMINISTRATION OF OATHS OF OFFICE & OATHS OF ALLEGIANCE ON COUNCILLORS-ELECT\n7. EXPRESSION OF APPRECIATION TO THE HONOURABLE JUSTICE DION BY MAYOR GRANUM\n8. INAUGURAL ADDRESS BY MAYOR GRANUM\n9. APPOINTMENTS TO THE BOARD OF METRO VANCOUVER\n10. APPOINTMENT TO DELTA POLICE BOARD\n11. APPOINTMENT OF COUNCIL MEMBERS TO EXTERNAL REGIONAL ORGANIZATIONS\n12. APPOINTMENT OF ACTING MAYORS FROM NOVEMBER 3, 2026 TO NOVEMBER 1, 2027\n13. ADJOURNMENT"
+      },
+      {
+        "field": "appointments",
+        "page": 4,
+        "quote": "A. THAT Mayor Melissa Granum be appointed as the first Director on the Metro Vancouver Board with an allocation of three (3) votes; B. THAT Councillor Alexander Fischer be appointed as the second Director on the Metro Vancouver Board with an allocation of three (3) votes; C. THAT Councillor Daniel Boisvert be appointed as the alternate Director to the first Director on the Metro Vancouver Board; and D. THAT Councillor Jat Puri be appointed as alternate Director to the second Director on the Metro Vancouver Board."
+      },
+      {
+        "field": "appointments",
+        "page": 4,
+        "quote": "THAT Councillor Daniel Boisvert be appointed as the Council representative on the Delta Police Board until November 1, 2027."
+      },
+      {
+        "field": "appointments",
+        "page": 5,
+        "quote": "A. THAT Councillor Jat Puri be appointed Acting Mayor from November 3, 2026 to December 31, 2026. B. THAT Councillor Alicia Guichon be appointed Acting Mayor from January 1, 2027 to February 28, 2027. C. THAT Councillor Sylvia Bishop be appointed Acting Mayor from March 1, 2027 to April 30, 2027. D. THAT Councillor Alexander Fischer be appointed Acting Mayor from May 1, 2027 to June 30, 2027. E. THAT Councillor Tammy Hansen be appointed Acting Mayor from July 1, 2027 to August 31, 2027. F. THAT Councillor Daniel Boisvert be appointed Acting Mayor from September 1, 2027 to October 31, 2027."
+      }
+    ],
+    "missing_or_uncertain_fields": []
+  }
+}
